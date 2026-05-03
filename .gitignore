@@ -1,0 +1,17 @@
+# Ignore generated output files from the ETL pipeline
+output_test/
+output/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment directories
+venv/
+.env/
+.env
+
+# IDE/editor files
+.vscode/
